@@ -1,7 +1,7 @@
 <!-- Budget: 15 lines. -->
 # Local model seat
 
-Budget: 15 lines. Today a local model cannot connect on its own (see SEAT-LOCAL.md). This file is ready for when it can.
+Budget: 15 lines. Today a local model cannot connect on its own (see docs/SEATS.md). This file is ready for when it can.
 
 1. Read `TABLE-RULES.md`, then the active preset in `presets/`.
 2. Watcher: not built yet. A bridge `local_seat.py` would run beside the server and call your local model on 127.0.0.1 only.
