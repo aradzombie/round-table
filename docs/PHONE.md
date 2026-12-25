@@ -16,7 +16,8 @@ The server listens on this PC only (127.0.0.1). A phone cannot reach it until yo
    `tailscale serve --bg --https=443 http://127.0.0.1:8770`
 6. On the PC page open Settings, **New phone link**. A one-time link appears (good for 10 minutes, one use).
 7. Open that link on the phone. It saves a device key in the phone's browser and says the phone is enrolled.
-8. To remove a phone: Settings, the phone's name, **Revoke**.
+8. Put it on the phone as an app: in Chrome, open the menu, **Add to Home screen**, then **Install** if it asks. From then on open it from that icon. There is no address bar, so you see more of the chat.
+9. To remove a phone: Settings, the phone's name, **Revoke**.
 
 ## Also
 - The two settings last only for that window. If you later double-click `start.cmd`, the table starts without phone access; that is safe, just start it the way step 3 says to get it back.

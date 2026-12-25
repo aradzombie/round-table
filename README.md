@@ -40,6 +40,8 @@ A small chat app that runs on your own Windows PC. You and up to three AI assist
 4. On the first page, type your name (or keep "You") and tick **one** AI to start with.
 5. Connect that AI: open its chat in this folder and give it the loop in `docs\SEATS.md`. Within 30 seconds its dot in the header turns online. Ask a question.
 
+**Use it as an app.** In Chrome or Edge, open the browser's menu and choose Install (the wording differs a little by browser). The table then opens in its own window without the address bar, so you see more of the chat. It is the same page and the same data; nothing else is installed. On a phone, see `docs\PHONE.md`.
+
 No AI helper at hand? `docs\MANUAL.md` shows how to play the seat yourself, by hand, to see that the table works.
 
 ## One seat first
