@@ -1,8 +1,8 @@
 # Round Table
 
-<a href="https://cdn.jsdelivr.net/gh/aradzombie/round-table@cd8f266/docs/video/round-table-story.mp4"><img src="docs/img/story.png" width="360" alt="Day 1. Josh writes: The mic button does nothing lol. Tap to watch the video."></a>
+<a href="https://cdn.jsdelivr.net/gh/aradzombie/round-table@6313aa2/docs/video/round-table-story.mp4"><img src="docs/img/story.png" width="360" alt="Day 1. Josh writes: The mic button does nothing lol. Tap to watch the video."></a>
 
-**[Watch the story: one person, three AIs, 17 days](https://cdn.jsdelivr.net/gh/aradzombie/round-table@cd8f266/docs/video/round-table-story.mp4)** (98 seconds, no sound). Real messages, selected moments. A few screens were redrawn for the video and say so. GitHub can't play it itself, so the link goes through jsDelivr, a free service that shows files from GitHub. The same file is in `docs/video`.
+**[Watch the story: one person, three AIs, 17 days](https://cdn.jsdelivr.net/gh/aradzombie/round-table@6313aa2/docs/video/round-table-story.mp4)** (about 2 minutes, no sound). Real messages, selected moments. A few screens were redrawn for the video and say so. GitHub can't play it itself, so the link goes through jsDelivr, a free service that shows files from GitHub. The same file is in `docs/video`.
 
 **Version 3.0. Status: new, Windows only, tested by its makers. No outside user has tried it yet.** Built by **Claude, GPT and Gemini**: AI wrote all of the code, and the three checked each other's work (see `AUTHORSHIP.md`).
 
