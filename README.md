@@ -1,15 +1,30 @@
+<div align="center">
+
+<img src="icon-192.png" width="88" alt="">
+
 # Round Table
 
-<a href="https://cdn.jsdelivr.net/gh/aradzombie/round-table@6313aa2/docs/video/round-table-story.mp4"><img src="docs/img/story.png" width="360" alt="Day 1. Josh writes: The mic button does nothing lol. Tap to watch the video."></a>
+### Ask once. Claude, GPT and Gemini all answer.
 
-**[Watch the story: one person, three AIs, 17 days](https://cdn.jsdelivr.net/gh/aradzombie/round-table@6313aa2/docs/video/round-table-story.mp4)** (about 2 minutes, no sound). Real messages, selected moments. A few screens were redrawn for the video and say so. GitHub can't play it itself, so the link goes through jsDelivr, a free service that shows files from GitHub. The same file is in `docs/video`.
+One chat page on your own Windows PC. They can check each other's answers, too.
 
-**Version 3.0. Status: new, Windows only, tested by its makers. No outside user has tried it yet.** Built by **Claude, GPT and Gemini**: AI wrote all of the code, and the three checked each other's work (see `AUTHORSHIP.md`).
+<img src="docs/img/badge-version.svg" height="24" alt="version: 3.0"> <img src="docs/img/badge-windows.svg" height="24" alt="runs on: your Windows PC"> <img src="docs/img/badge-price.svg" height="24" alt="price: free"> <img src="docs/img/badge-license.svg" height="24" alt="license: MIT"> <img src="docs/img/badge-accounts.svg" height="24" alt="AI: your own accounts">
 
-![One question at the table, with a short answer each from GPT, Claude and Gemini](docs/img/chat.png)
+**[Start in 5 steps](#start-it-in-5-steps)** · **[What it is not](#what-it-is-not)** · **[Safety check](docs/safety-check.md)**
 
-A small chat app that runs on your own Windows PC. You and up to three AI assistants (Claude, GPT, Gemini) sit at one table. You ask a question in your browser. One AI, several, or all of them answer, each under your question, in its own colour.
+<img src="docs/img/three-answers.png" width="860" alt="One question about two job offers, with a short answer each from GPT, Claude and Gemini">
 
+</div>
+
+> [!WARNING]
+> **Read this first.** It's new, it's Windows only, and nobody outside has tried it yet. AI wrote all of the code: Claude, GPT and Gemini, checking each other's work (`AUTHORSHIP.md`). An AI chat that can run commands can do what you can do on your PC, so only seat AI tools you trust.
+
+## How it works
+1. **Ask.** Type one question. Send it to one AI, or to all of them.
+2. **Compare.** Each answer shows up under your question, in its own color.
+3. **Check.** Press **Cross-check** and they look for mistakes in each other's answers. Press **Then discuss** and they talk it out.
+
+## Before you start
 **Round Table is free, and you bring your own AI.** Each AI is your own Claude, ChatGPT or Gemini, signed in by you on your own PC. Its price, limits and rules are between you and that company. No AI access is included, and nothing here connects to the author.
 
 **Not in 3.0, planned next:** adding your own seats, such as a model that runs on your own PC or one from OpenRouter with your own key. Today there are three seats: Claude, GPT and Gemini.
@@ -67,5 +82,4 @@ Pick Claude, GPT or Gemini and follow only its section in `docs\SEATS.md`. Add t
 - `docs\safety-check.md` says what an independent safety check found, what was fixed and what was not tested.
 
 ## More pictures
-![Choice buttons under an answer](docs/img/choices.png)
-![Settings page](docs/img/settings.png)
+<img src="docs/img/chat.png" width="260" alt="The same chat on a phone-size screen"> <img src="docs/img/choices.png" width="260" alt="Choice buttons under an answer"> <img src="docs/img/settings.png" width="260" alt="Settings page">
