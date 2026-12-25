@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="dark light">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Round table">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Round table</title>
+<link rel="stylesheet" href="/style.css">
+</head><body>
+<header><h1>Round Table</h1><span id="dots" role="group" aria-label="Seats"></span><span id="turn">...</span><button class="g" id="gear" aria-label="Settings">&#9881;</button></header>
+<div id="offline" role="status" aria-live="polite">You are offline. What you type stays in the box, and Send works again when the connection is back.</div>
+<div id="banner"><span id="bantxt"></span><button class="g s" id="banretry" style="display:none" aria-label="Retry"></button></div>
+<div id="wrap"><div id="connnote" role="status">Connecting...</div><div id="empty" style="display:none">No messages yet. Type a question below and tap Send.</div><div id="log"></div><button id="newmsg" aria-label="Jump to the newest message">&#8595;</button></div>
+<section id="settings" class="sheet" role="dialog" aria-label="Settings"></section>
+<div id="tables" class="sheet" role="dialog" aria-label="Old tables">
+<div class="top"><h2 id="thead">Old tables</h2><button class="g" id="tx">Close</button></div>
+<div id="tlist"></div>
+<div id="tview"></div>
+</div>
+<div id="fview" class="sheet" role="dialog" aria-label="Attached file">
+<div class="top"><h2 id="fname">File</h2><button class="g" id="fx">Close</button></div>
+<pre id="ftext"></pre>
+</div>
+<div id="mmscrim"></div>
+<div id="msgmenu" role="dialog" aria-label="Message actions"><div id="mmt"></div><button id="mmreply">Reply</button><button class="g" id="mmcopy">Copy message</button><button class="g" id="mmx">Cancel</button></div>
+<div id="viewer" role="dialog" aria-label="Picture"><button class="g" id="vx">Close</button><img id="vimg" alt="Attached picture"></div>
+<div id="toast" role="status" aria-live="polite"><span id="toasttxt"></span><button id="toastundo" style="display:none" aria-label="Undo"></button></div>
+<footer>
+<div id="runbar" role="status" aria-live="polite" hidden><span id="runtxt"></span><button id="runstop" aria-label="Stop the table">Stop</button></div>
+<div id="playbar" role="status" aria-live="polite" hidden><span id="playtxt"></span><button class="g" id="playpause">Pause</button><button class="g" id="playstop">Stop</button></div>
+<div id="burstbar" role="status" aria-live="polite"><span id="btxt"></span><button id="bsend">Send now</button></div>
+<div id="interim" aria-live="off"></div>
+<div id="retryto" style="display:none"><span id="retrytxt"></span><button class="g s" id="retrychg" style="display:none"></button></div>
+<div id="statusrow"><div class="seg" id="modeseg" role="group" aria-label="How the AIs answer this question"><button class="g" data-m="turns" aria-pressed="true">Turns</button><button class="g" data-m="all" aria-pressed="false">All at once</button></div><button class="g" id="discbtn" aria-pressed="false">Discuss after: off</button></div>
+<div id="filenote" role="status" style="display:none">Your file was not kept. Attach it again.</div>
+<div id="attrow"></div>
+<div id="aud" role="group" aria-label="Who answers"></div>
+<div id="draftnote" role="status" aria-live="polite" style="display:none"><span id="draftnotetxt"></span><button class="g" id="draftnotex" aria-label="OK, hide this note">OK</button></div>
+<div id="replystrip"><span id="rptxt"></span><button class="g" id="rpx" aria-label="Cancel the reply">&#10005;</button></div>
+<div class="comp">
+<button class="g ic" id="attach" aria-label="Attach a picture, PDF or text file"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 6.5v9.2a4.5 4.5 0 0 1-9 0V5.8a3 3 0 0 1 6 0v9.4a1.5 1.5 0 0 1-3 0V6.5H9.5v8.7a3 3 0 0 0 6 0V5.8a4.5 4.5 0 0 0-9 0v9.9a6 6 0 0 0 12 0V6.5z"/></svg></button><input type="file" id="filein" accept="image/jpeg,image/png,image/webp,application/pdf,text/plain,.jpg,.jpeg,.png,.webp,.pdf,.txt,.md,.log,.json,.csv,.py,.js,.ps1" style="display:none" multiple><textarea id="box" rows="1" placeholder="Message" aria-label="Message"></textarea>
+<button class="g" id="foldbtn" aria-expanded="false" aria-label="Who answers and how: change"></button>
+<button class="g ic" id="mic" aria-pressed="false" aria-label="Speak your message into the box"><svg class="s-mic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V22h2v-3.08A7 7 0 0 0 19 12h-2z"/></svg><svg class="s-stop" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg></button>
+<button class="ic" id="send" aria-label="Send message"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-7 7 1.4 1.4L11 7.8V20h2V7.8l4.6 4.6L19 11z"/></svg></button></div>
+<div id="micnote" role="status" aria-live="polite"></div>
+</footer>
+<script src="/speech_text.js"></script>
+<script src="/stt_rec.js"></script>
+<script src="/tts_player.js"></script>
+<script src="/dictate.js"></script>
+<script src="/base.js"></script>
+<script src="/undo.js"></script>
+<script src="/net.js"></script>
+<script src="/format.js"></script>
+<script src="/bubble.js"></script>
+<script src="/status.js"></script>
+<script src="/playbar.js"></script>
+<script src="/chat.js"></script>
+<script src="/send.js"></script>
+<script src="/held.js"></script>
+<script src="/compose.js"></script>
+<script src="/tables.js"></script>
+<script src="/settings.js"></script>
+<script src="/setup.js"></script>
+</body></html>

@@ -1,0 +1,5 @@
+# your table, keys and uploads live here: never commit them
+data/
+*-token.txt
+__pycache__/
+*.pyc

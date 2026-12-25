@@ -1,0 +1,9 @@
+{
+  "_note": "One Kokoro voice per AI (Apache-2.0 model). Change a voice id here; the cache is keyed by voice, so a change takes effect at once.",
+  "voices": {
+    "Claude": {"voice": "bf_emma", "lang": "en-gb"},
+    "Gemini": {"voice": "am_michael", "lang": "en-us"},
+    "GPT": {"voice": "af_heart", "lang": "en-us"}
+  },
+  "speed": 1.0
+}
