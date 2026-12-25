@@ -4,7 +4,7 @@
 
 **[Watch the story: one person, three AIs, 17 days](https://cdn.jsdelivr.net/gh/aradzombie/round-table@cd8f266/docs/video/round-table-story.mp4)** (98 seconds, no sound). Real messages, selected moments. A few screens were redrawn for the video and say so. GitHub can't play it itself, so the link goes through jsDelivr, a free service that shows files from GitHub. The same file is in `docs/video`.
 
-**Version 3.0. Status: new, Windows only, tested by its makers. No outside user has tried it yet.** AI wrote the code (see `AUTHORSHIP.md`).
+**Version 3.0. Status: new, Windows only, tested by its makers. No outside user has tried it yet.** Built by **Claude, GPT and Gemini**: AI wrote all of the code, and the three checked each other's work (see `AUTHORSHIP.md`).
 
 ![One question at the table, with a short answer each from GPT, Claude and Gemini](docs/img/chat.png)
 
