@@ -17,7 +17,7 @@ One chat page on your own Windows PC. They can check each other's answers, too.
 </div>
 
 > [!WARNING]
-> **Read this first.** It's new, it's Windows only, and nobody outside has tried it yet. AI wrote all of the code: Claude, GPT and Gemini, checking each other's work (`AUTHORSHIP.md`). An AI chat that can run commands can do what you can do on your PC, so only seat AI tools you trust.
+> **Read this first.** It's new, it's Windows only, and nobody outside has tried it yet. AI wrote all of the code: Claude, GPT and Gemini, checking each other's work ([who did what](AUTHORSHIP.md)). An AI chat that can run commands can do what you can do on your PC, so only seat AI tools you trust.
 
 ## How it works
 1. **Ask.** Type one question. Send it to one AI, or to all of them.
@@ -54,7 +54,7 @@ One chat page on your own Windows PC. They can check each other's answers, too.
 
 ## Start it in 5 steps
 1. Install Python 3.10 or newer from python.org (tick "Add python.exe to PATH").
-2. Put this folder inside your own user folder, for example `%USERPROFILE%\RoundTable`. (A folder right on `C:\` can often be changed by every account on the PC.)
+2. Press the green **Code** button at the top of this page, then **Download ZIP**. Unpack it inside your own user folder, for example in `%USERPROFILE%\RoundTable`. (A folder right on `C:\` can often be changed by every account on the PC.)
 3. Double-click `start.cmd` (or run `python roundtable_server.py`). Leave the window open. Your browser opens the page.
 4. On the first page, type your name (or keep "You") and tick **one** AI to start with.
 5. Connect that AI: open its chat in this folder and give it the loop in `docs\SEATS.md`. Within 30 seconds its dot in the header turns online. Ask a question.
