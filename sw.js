@@ -1,5 +1,5 @@
 "use strict";
-const CACHE="rt-shell-v1";
+const CACHE="rt-shell-v2";
 const SHELL=["/","/style.css","/base.js","/undo.js","/net.js","/format.js","/bubble.js","/status.js","/playbar.js","/chat.js","/send.js","/held.js","/compose.js","/tables.js","/settings.js","/setup.js","/speech_text.js","/tts_player.js","/dictate.js","/stt_rec.js","/manifest.webmanifest","/icon-192.png","/icon-512.png","/apple-touch-icon.png"];
 const OURS=(k)=>k===CACHE||k.startsWith(CACHE + "-");
 const REFRESH_EVERY=5 * 60 * 1000,REL="/release.json";

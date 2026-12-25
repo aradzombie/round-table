@@ -265,17 +265,50 @@ if (RT.hasRid(pending.id)) {finishPending();RT.toast("That message had already a
 pending=null;needsPick=false;savePending();saveDraftSoon();renderRetryTo();RT.paintBanner();canSend();
 };
 function attMsg(t) {RT.paintBanner(t,true);setTimeout(()=>{if ($("bantxt").textContent===t) RT.paintBanner("");},5000);}
-$("attach").onclick=()=>$("filein").click();
-$("filein").onchange=()=>{
-for (const f of $("filein").files) {
-if (atts.length>=4) {attMsg("At most 4 files on one message.");break;}
-if (!OKEXT.test(f.name)) {attMsg("Only a jpg, png or webp picture, a PDF, or a text file can be attached.");continue;}
-if (f.size>10 * 1024 * 1024) {attMsg(f.name + " is over 10 MB.");continue;}
-if (!f.size) {attMsg(f.name + " is empty.");continue;}
+const MAXF=5,ALLACC=$("filein").accept,FILEACC="application/pdf,text/plain,.pdf,.txt,.md,.log,.json,.csv,.py,.js,.ps1";   // 5 = the server's MAX_FILES
+function addFiles(list) {
+const notes=[],left=[];
+for (const f of list) {
+if (atts.length>=MAXF) {left.push(f.name);continue;}
+if (!OKEXT.test(f.name)) {notes.push("Only a jpg, png or webp picture, a PDF, or a text file can be attached.");continue;}
+if (f.size>10 * 1024 * 1024) {notes.push(f.name + " is over 10 MB.");continue;}
+if (!f.size) {notes.push(f.name + " is empty.");continue;}
 const key=RT.uid();atts.push({key,file:f,rid:"u" + key,id:"",url:/^image\//.test(f.type)?URL.createObjectURL(f):"",ctl:null});
 }
-$("filein").value="";renderAtts();canSend();
+if (left.length) notes.unshift("At most " + MAXF + " files on one message. Left out: " + left.join(", ") + ".");
+if (notes.length) {const t=notes.filter((x,i)=>notes.indexOf(x)===i).join(" ");attMsg(t);if (left.length&&RT.toast) RT.toast(t,7000);}
+renderAtts();canSend();
+}
+// Phones: the paperclip asks Photos (the phone's own multi-pick screen) or Files. A computer opens the file window as before.
+const am=$("attmenu"),asc=$("attscrim");
+function attClose(back) {
+if (am.hidden) return false;
+am.hidden=true;asc.style.display="none";$("attach").setAttribute("aria-expanded","false");
+if (back!==false) {try {$("attach").focus({preventScroll:true});} catch (e) {}}
+return true;
+}
+function attOpen() {
+const r=$("attach").getBoundingClientRect();
+am.style.bottom=Math.max(8,window.innerHeight - r.top + 8) + "px";
+am.hidden=false;asc.style.display="block";$("attach").setAttribute("aria-expanded","true");
+try {$("attpic").focus({preventScroll:true});} catch (e) {}
+}
+RT.onBack(()=>attClose());
+asc.onclick=()=>attClose();
+$("attach").setAttribute("aria-haspopup","menu");$("attach").setAttribute("aria-expanded","false");
+$("attach").onclick=()=>{
+if (!RT.touch) {$("filein").accept=ALLACC;$("filein").click();return;}
+if (am.hidden) attOpen();else attClose();
 };
+$("attpic").onclick=()=>{attClose();$("filepic").click();};
+$("attfile").onclick=()=>{attClose();$("filein").accept=FILEACC;$("filein").click();};
+am.addEventListener("keydown",(e)=>{
+const b=[$("attpic"),$("attfile")],i=b.indexOf(document.activeElement);
+if (e.key==="ArrowDown"||e.key==="ArrowUp") {e.preventDefault();b[(i+(e.key==="ArrowDown"?1:b.length - 1)) % b.length].focus();}
+else if (e.key==="Tab") {attClose(false);}
+});
+$("filein").onchange=()=>{const l=Array.from($("filein").files);$("filein").value="";addFiles(l);};
+$("filepic").onchange=()=>{const l=Array.from($("filepic").files);$("filepic").value="";addFiles(l);};
 function renderAtts() {
 const row=$("attrow");row.textContent="";row.style.display=atts.length?"flex":"none";if (atts.length) $("filenote").style.display="none";saveDraftSoon();
 for (const a of atts) {
