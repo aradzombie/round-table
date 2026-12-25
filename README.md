@@ -12,7 +12,7 @@ One chat page on your own Windows PC. They can check each other's answers, too.
 
 **[Start in 5 steps](#start-it-in-5-steps)** · **[What it is not](#what-it-is-not)** · **[Safety check](docs/safety-check.md)**
 
-<img src="docs/img/three-answers.png" width="860" alt="A question about a mic button that does nothing, with a different answer each from GPT, Claude and Gemini">
+<img src="docs/img/three-answers.png" width="860" alt="One question, what color the Send button should be, with a different answer each from GPT, Claude and Gemini">
 
 <sub>Example chat</sub>
 
