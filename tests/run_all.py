@@ -5,7 +5,7 @@ HERE = Path(__file__).resolve().parent
 env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONDONTWRITEBYTECODE="1")
 tot_p = tot_f = 0
 bad = []
-for name in ("test_flow.py", "test_fast.py", "test_offpc.py", "test_page_ui.py", "test_attach.py", "test_start.py", "test_text.py"):
+for name in ("test_flow.py", "test_fast.py", "test_offpc.py", "test_page_ui.py", "test_attach.py", "test_start.py", "test_text.py", "test_keep_unknown_authors.py"):
     r = subprocess.run([sys.executable, name], cwd=str(HERE), env=env, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=400)
     out = r.stdout + r.stderr
     print(out)

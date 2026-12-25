@@ -667,6 +667,9 @@ def load_state_file():
 _LOGCACHE = {"key": None, "val": None}
 
 
+KNOWN_SHAPE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_ .'\-]{0,39}")   # an author this table does not know (a seat added by a newer version) is kept, never cut off
+
+
 def read_log_full():
     """Returns (msgs, good_end_offset, torn_tail_bytes, interior_error)."""
     if not LOG.exists():
@@ -684,7 +687,7 @@ def read_log_full():
         if ln.strip():
             try:
                 rec = json.loads(ln.decode("utf-8"))
-                if not isinstance(rec, dict) or not isinstance(rec.get("seq"), int) or rec.get("author") not in LOG_AUTHORS or not isinstance(rec.get("body"), str):
+                if not isinstance(rec, dict) or not isinstance(rec.get("seq"), int) or not isinstance(rec.get("author"), str) or not (rec["author"] in LOG_AUTHORS or KNOWN_SHAPE.fullmatch(rec["author"])) or not isinstance(rec.get("body"), str):
                     raise ValueError("bad record")
                 if rec["seq"] != len(msgs) + 1:
                     raise ValueError("seq gap")
