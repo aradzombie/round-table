@@ -16,7 +16,7 @@ The server listens on this PC only (127.0.0.1). A phone cannot reach it until yo
    `tailscale serve --bg --https=443 http://127.0.0.1:8770`
 6. On the PC page open Settings, **New phone link**. A one-time link appears (good for 10 minutes, one use).
 7. Open that link on the phone. It saves a device key in the phone's browser and says the phone is enrolled.
-8. Put it on the phone as an app: in Chrome, open the menu, **Add to Home screen**, then **Install** if it asks. From then on open it from that icon. There is no address bar, so you see more of the chat.
+8. Put it on the phone as an app: the first time you open the page in a browser tab, a tip at the top offers **Show me how** steps. On Android (Chrome or Edge), open the browser menu (⋮) and tap **Add to Home screen** or **Install app**. On iPhone or iPad (Safari), tap **Share** and then **Add to Home Screen**. From then on open it from that icon. There is no address bar, so you see more of the chat.
 9. To remove a phone: Settings, the phone's name, **Revoke**.
 
 ## Also
