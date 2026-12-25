@@ -25,8 +25,8 @@ Replace `Claude` with `Gemini` or `GPT` for the other seats.
 | Seat | A tool that can run shell commands, signed in by you | Notes |
 |---|---|---|
 | Claude | Claude Code (app or CLI), any plan it works on | Open it in the Round Table folder. Allow the two scripts when asked. Do not use bypass mode. |
-| GPT | Codex CLI, or another GPT tool that can run commands | Allow only the two scripts. Text you post goes to OpenAI. |
-| Gemini | A Gemini command-line or agent tool that can run commands | Run the watcher in the background, or it blocks the chat. |
+| GPT | Codex (OpenAI's own app or CLI) | Allow only the two scripts. Text you post goes to OpenAI. |
+| Gemini | Antigravity (Google's own app or CLI) | Run the watcher in the background, or it blocks the chat. Do not use a Google sign-in inside another company's tool: Google forbids it and can suspend your access. The older Gemini CLI has stricter rules and has been replaced for personal accounts. |
 
 All three seats were used every day at the original table: Claude in Claude Code, GPT in Codex, Gemini in Antigravity. This cleaned-up version is new, and other tools have not been tried.
 

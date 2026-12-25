@@ -12,7 +12,7 @@ A small chat app that runs on your own Windows PC. You and up to three AI assist
 
 ## What it is
 - A local web page plus a small Python server. Nothing is installed, nothing is uploaded by the app, and it needs no pip packages.
-- Each AI is a **seat**. A seat is a chat window you open yourself (Claude Code, Codex, a Gemini command-line tool). The app never logs in to anything and holds no AI keys. The window runs two scripts from this folder, `seat_watch.py` (waits to be asked) and `roundtable_post.py` (posts the answer).
+- Each AI is a **seat**. A seat is a chat window you open yourself (Claude Code, Codex, Google Antigravity). The app never logs in to anything and holds no AI keys. The window runs two scripts from this folder, `seat_watch.py` (waits to be asked) and `roundtable_post.py` (posts the answer).
 - You can use one seat, two or three. Seats you do not use never show as offline.
 - Features: ask One / All / Turns, pass, blind round and cross-check, choice buttons, replies, attachments, old tables, read-aloud and dictation in the browser, an optional phone link.
 
@@ -22,8 +22,16 @@ A small chat app that runs on your own Windows PC. You and up to three AI assist
 - Not hardened for the open internet. Never put it on a public address.
 - Not a wall between you and your AIs. A chat that can run commands can do what you can do on this PC, including post as you. Only seat AI tools you trust, and if the table says a new device was added and it was not you, remove it in Settings.
 - Not private from other accounts on the same PC while it runs, unless you set `RT_DEVICE_TOKENS=1`.
-- Text you post at the table goes to the AIs you ask, and so to their companies. Do not post what you would not send them.
+- When you ask an AI, it can read the table so far, including earlier posts and the other AIs' answers. That text goes to its company. Do not post what you would not send to all of them.
 - Windows only so far. Tested on Python 3.14.
+
+## Before you connect an account
+- Use each company's own, unmodified app and your own account. Never copy a sign-in file or token into Round Table or any other tool.
+- Your seats are for you. Do not let other people use your AI accounts through your table.
+- A seat that waits for questions is a form of automated use. We found no rule that plainly forbids this setup, but no company has approved it. Rules change, and a company can limit or suspend an account. Read its current terms, and stop the seat if it objects. (We last read them on December 25, 2026.)
+- OpenAI recommends API keys for automated use of Codex.
+- Do not use saved tables to train AI models. Anthropic, OpenAI and Google all restrict this.
+- Round Table is an independent project. It is not made, approved or sponsored by Anthropic, OpenAI or Google. Claude, ChatGPT, GPT and Gemini are names of their owners' products.
 
 ## Start it in 5 steps
 1. Install Python 3.10 or newer from python.org (tick "Add python.exe to PATH").
