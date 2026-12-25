@@ -2,11 +2,13 @@
 
 **Version 3.0. Status: new, Windows only, tested by its makers. No outside user has tried it yet.** AI wrote the code (see `AUTHORSHIP.md`).
 
-![A question and an answer at the table, on a phone-sized page](docs/img/chat.png)
+![One question at the table, with a short answer each from GPT, Claude and Gemini](docs/img/chat.png)
 
 A small chat app that runs on your own Windows PC. You and up to three AI assistants (Claude, GPT, Gemini) sit at one table. You ask a question in your browser. One AI, several, or all of them answer, each under your question, in its own colour.
 
 **Round Table is free, and you bring your own AI.** Each AI is your own Claude, ChatGPT or Gemini, signed in by you on your own PC. Its price, limits and rules are between you and that company. No AI access is included, and nothing here connects to the author.
+
+**Not in 3.0, planned next:** adding your own seats, such as a model that runs on your own PC or one from OpenRouter with your own key. Today there are three seats: Claude, GPT and Gemini.
 
 ## What it is
 - A local web page plus a small Python server. Nothing is installed, nothing is uploaded by the app, and it needs no pip packages.
