@@ -12,9 +12,9 @@ One chat page on your own Windows PC. They can check each other's answers, too.
 
 **[Start in 5 steps](#start-it-in-5-steps)** · **[What it is not](#what-it-is-not)** · **[Safety check](docs/safety-check.md)**
 
-<img src="docs/img/three-answers.png" width="860" alt="Josh asks if today is a good day to build a new computer. GPT, Claude and Gemini each answer with different tips.">
+<img src="docs/img/product.png" width="860" alt="Video of the app. Josh asks if today is a good day to build a new computer, and GPT, Claude and Gemini each answer. Then Josh asks for suggested replies, and one answer ends in buttons to tap.">
 
-<sub>A real chat, shortened</sub>
+<sub>Real chats, shortened</sub>
 
 </div>
 
